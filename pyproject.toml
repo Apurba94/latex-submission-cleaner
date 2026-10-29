@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "latex-submission-cleaner"
+version = "0.1.0"
+description = "Strip comments, TODO notes and unused files from a LaTeX project for arXiv/journal submission."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "JANIN A APURBA", email = "japurba97@gmail.com"}]
+keywords = ["research", "automation", "reproducibility", "academic"]
+dependencies = []
+
+[project.scripts]
+latex-submission-cleaner = "latex_submission_cleaner.cli:main"
+
+[tool.setuptools]
+packages = ["latex_submission_cleaner"]
